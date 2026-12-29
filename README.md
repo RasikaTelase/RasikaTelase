@@ -1,45 +1,104 @@
-<h1 align="center">Hi 👋, I'm Rasika Telase</h1>
-<h3 align="center">AI/ML Engineer | Computer Vision | Deep Learning | Autonomous Drones.</h3>
 
-<img align="right" alt="coding" width="300" src="https://i.pinimg.com/originals/e7/26/c7/e726c74ac081eed50feee1433d12c998.gif">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rasikatelase&label=Profile%20views&color=0e75b6&style=flat" alt="rasikatelase" /> </p>
+# 👋 Hi, I'm Rasika Telase
 
-- 🌱 I’m currently learning **RAG, Agentic AI**
+### Associate AI/ML Engineer | Python Developer
 
-- 👨‍💻 All of my projects are available at [https://github.com/RasikaTelase](https://github.com/RasikaTelase)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer;Machine+Learning+%7C+Deep+Learning;Computer+Vision+%7C+Generative+AI;LLMs+%7C+RAG+%7C+AI+Agents" alt="Animated introduction" />
 
-- 💬 Ask me about    •Python • PX4 • Machine Learning • Deep Learning.
+<img src="https://komarev.com/ghpvc/?username=RasikaTelase&style=for-the-badge&color=blue" alt="Profile views"/>
 
-- 📫 How to reach me **rasikatelase675@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/rasika-telase" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rasika telase" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/profile/rasikatelase675" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@rasikatelase675" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-</p>
+## 💫 About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rasikatelase&show_icons=true&locale=en&layout=compact" alt="rasikatelase" /></p>
+<img align="right" width="230" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rasikatelase&show_icons=true&locale=en" alt="rasikatelase" /></p>
+- 💼 Associate AI/ML Engineer with 1 year of experience.
+- 🧠 Machine Learning, Deep Learning and Computer Vision.
+- 🤖 Generative AI, LLMs, RAG and Agentic AI.
+- 🚀 Building intelligent AI applications.
+- 🧪 OC Go application testing and quality improvements.
+- 📚 Continuously learning emerging AI technologies.
 
-<!--
-**RasikaTelase/RasikaTelase** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br clear="right"/>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Languages and Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,tensorflow,pytorch,fastapi,flask,nodejs,express,mongodb,postgres,docker,git,github,vscode,postman&theme=dark" alt="Technology stack"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Technology |
+|---|---|
+| 🩺 Skin Disease Detector | TensorFlow, ResNet50, Flask |
+| 🧠 ADHD Detection | XGBoost, LightGBM, EEG |
+| 🚁 Autonomous Drone | YOLOv8, PX4, AirSim |
+| 🤖 AI Research Agent | Python, Streamlit, LLMs |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=RasikaTelase&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RasikaTelase&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=RasikaTelase&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RasikaTelase&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rasika-telase">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:rasikatelase675@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" alt="Gmail"/>
+</a>
+
+<a href="https://rasika-telase-portfolio-io.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=vercel" alt="Portfolio"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Building Intelligent Solutions, One Line of Code at a Time.
+
+⭐ Thanks for visiting my profile!
+
+</div>
